@@ -2,7 +2,7 @@
 
 Hi!
 
-I'm Jorge, a backend developer with a strong interest in infrastructure. The goal of this doc is for my peers to get to know me better and set clear expectations about how it is to interact with me.
+I'm Jorge, a backend developer with a strong interest in infrastructure. I live in **Argentina**, I'm into **football** and **asado**, and as a person I try to **give the best of myself**—at work and with the people around me. The goal of this doc is for my peers to get to know me better and set clear expectations about how it is to interact with me.
 
 I've been building systems and APIs for a while across different stacks. I work mainly with **Java** and **Go**, use **Node** when it fits, and have some **Python** in the toolbox. On the infra side, I'm comfortable with **AWS** and the usual DevOps practices around it. I care about reliability, clear APIs, and systems that are understandable and maintainable. I also care about working well with people—tech is a means to a goal, and the way we collaborate matters as much as the code we ship.
 
