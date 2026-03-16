@@ -43,6 +43,7 @@ One important context: I have a **baby under one year old**, and at this stage o
 
 - **Hidden agendas** — I’d rather we align openly.
 - **Not owning decisions or mistakes** — We decide as a team or individually; we own the outcome.
+- **Wasting time** — Unnecessary meetings, unclear scope, or going in circles. Time is limited; let’s use it well.
 
 ---
 
